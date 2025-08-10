@@ -1,4 +1,4 @@
-#!/Users/ishaicahila/Documents/Projects/human-engine/hooman/.venv/bin/python3.12
+#!/Users/ishaicahila/Documents/Projects/human-engine/hooman/.venv/bin/python
 # -*- coding: utf-8 -*-
 import re
 import sys

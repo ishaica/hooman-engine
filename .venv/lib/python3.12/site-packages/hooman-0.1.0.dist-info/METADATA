@@ -4,6 +4,9 @@ Version: 0.1.0
 Summary: Hooman — a tiny human-body engine. MVP: alveolar O2 gas exchange.
 Requires-Python: >=3.9
 Description-Content-Type: text/markdown
+Provides-Extra: server
+Requires-Dist: fastapi>=0.111; extra == "server"
+Requires-Dist: uvicorn>=0.30; extra == "server"
 
 # hooman — human-body engine (MVP: Alveolus O₂ exchange)
 

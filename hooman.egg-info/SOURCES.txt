@@ -4,12 +4,17 @@ hooman/__init__.py
 hooman.egg-info/PKG-INFO
 hooman.egg-info/SOURCES.txt
 hooman.egg-info/dependency_links.txt
+hooman.egg-info/requires.txt
 hooman.egg-info/top_level.txt
 hooman/entities/__init__.py
 hooman/entities/alveolus.py
 hooman/entities/capillary.py
 hooman/examples/alveolus_demo.py
+hooman/server/__init__.py
+hooman/server/app.py
 hooman/sim/__init__.py
 hooman/sim/integrators.py
 hooman/systems/__init__.py
 hooman/systems/gas_exchange.py
+tests/test_alveolus_analytic.py
+tests/test_capillary_plugflow.py
